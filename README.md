@@ -2,8 +2,7 @@
 
 pdm-purifier keeps PDM's development workflow on locked,
 Nix-resolved dependencies. Use the normal build and test commands in your
-working tree; building the project itself in the Nix sandbox is an
-optional next step.
+working tree.
 
 pdm.lock pins every package with the names and hashes of its files, but not
 their URLs, and it pins nothing that PDM installs to build a package.
